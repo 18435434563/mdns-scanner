@@ -1,0 +1,10 @@
+mdns-scanner
+*.exe
+*.dll
+*.so
+*.dylib
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
